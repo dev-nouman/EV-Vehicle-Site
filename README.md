@@ -25,35 +25,6 @@ A modern and interactive landing page built with React featuring dynamic hero te
 
 ---
 
-## 📁 Project Structure
-
-src/
-├── components/
-│   ├── Background/
-│   │   ├── Background.jsx
-│   │   └── Background.css
-│   │
-│   ├── Hero/
-│   │   ├── Hero.jsx
-│   │   └── Hero.css
-│   │
-│   └── Navbar/
-│       ├── Navbar.jsx
-│       └── Navbar.css
-│
-├── assets/
-│   ├── image1.png
-│   ├── image2.png
-│   ├── image3.png
-│   ├── video1.mp4
-│   ├── play_icon.png
-│   └── pause_icon.png
-│
-├── App.jsx
-└── main.jsx
-
----
-
 ## ⚙️ How It Works
 
 - heroCount controls which text + background is shown
